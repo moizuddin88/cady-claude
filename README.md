@@ -10,6 +10,6 @@ Clone the repo and open it in your editor of choice.
 
 This project is a scratchpad for experimenting with Claude Code workflows, including automated pull requests, GitHub CLI integration, and more.
 
-## Liscense
+## License
 
 MIT
